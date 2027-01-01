@@ -73,7 +73,7 @@ except ImportError:
     mt_types = None
     mt_html = None
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9246618303:AAHKIuXTWMvEum1bYNWfJR0_K1eRtWg-ihs")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9246618303:AAH9cc9WAoH_EanhFz4LFgCuwpUtkLtxykQ")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "958950761"))
 ADMIN_ID_2 = int(os.getenv("ADMIN_ID_2", "5398341430"))
 ADMIN_IDS   = {ADMIN_ID, ADMIN_ID_2}
