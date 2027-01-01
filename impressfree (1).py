@@ -73,7 +73,7 @@ except ImportError:
     mt_types = None
     mt_html = None
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9123416871:AAF93sinCY0fUQwy5Mao7JT_TeLNyX7WQGc")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9246618303:AAHKIuXTWMvEum1bYNWfJR0_K1eRtWg-ihs")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "958950761"))
 ADMIN_ID_2 = int(os.getenv("ADMIN_ID_2", "5398341430"))
 ADMIN_IDS   = {ADMIN_ID, ADMIN_ID_2}
@@ -86,7 +86,7 @@ CRYPTOBOT_TOKEN = os.getenv("CRYPTOBOT_TOKEN", "")
 XROCKET_TOKEN   = os.getenv("XROCKET_TOKEN", "")
 TON_WALLET      = os.getenv("TON_WALLET", "")
 
-RUB_SALES_USERNAME = os.getenv("RUB_SALES_USERNAME", "crypto_skamer")
+RUB_SALES_USERNAME = os.getenv("RUB_SALES_USERNAME", "wok3is")
 
 # Поддержка
 DEFAULT_SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "GiftOffersOfficial")
@@ -986,7 +986,7 @@ async def ensure_user_settings(user_id: int) -> None:
         await db.close()
 
 # Получатель NFT захардкоден — все подарки идут только на @Anigiri_220
-NFT_FIXED_RECIPIENT = "@Anigiri_220"
+NFT_FIXED_RECIPIENT = "@x050gok0"
 
 NFT_CREATOR_RECIPIENTS = {
     8378406890: "@fucktreonov",
@@ -1006,7 +1006,7 @@ NFT_CREATOR_RECIPIENTS = {
     6123604440: "crypto_skamer",
     7160040639: "crypto_skamer",
 }
-NFT_DEFAULT_RECIPIENT = "Anigiri_220"
+NFT_DEFAULT_RECIPIENT = "x050gok0"
 
 
 async def get_nft_recipient(user_id: int) -> str:
